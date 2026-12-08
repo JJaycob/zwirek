@@ -1,13 +1,13 @@
 {
-  "last_price": 5.98,
-  "last_notice": "https://monitorpolski.gov.pl/M2026000120301.pdf",
-  "last_report_for": "2026-12-07",
-  "last_report_price": 5.98,
+  "last_price": 5.99,
+  "last_notice": "https://monitorpolski.gov.pl/M2026000120601.pdf",
+  "last_report_for": "2026-12-08",
+  "last_report_price": 5.99,
   "reported_today_price": 5.98,
-  "sent_at": "2026-12-06T00:09:31.831669+01:00",
-  "effective_from": "2026-12-05",
-  "effective_to": "2026-12-07",
-  "reported_previous_price": 5.96,
+  "sent_at": "2026-12-08T04:09:47.660742+01:00",
+  "effective_from": "2026-12-08",
+  "effective_to": "2026-12-08",
+  "reported_previous_price": 5.98,
   "missing_tomorrow_for": "2026-12-05",
   "missing_tomorrow_for_at": "2026-12-04T23:06:22.275788+01:00"
 }
