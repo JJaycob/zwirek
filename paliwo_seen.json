@@ -1,13 +1,13 @@
 {
-  "last_price": 5.96,
-  "last_notice": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-10-grudnia-2026-r",
-  "last_report_for": "2026-12-10",
-  "last_report_price": 5.96,
+  "last_price": 5.94,
+  "last_notice": "https://monitorpolski.gov.pl/M2026000121701.pdf",
+  "last_report_for": "2026-12-11",
+  "last_report_price": 5.94,
   "reported_today_price": 5.98,
-  "sent_at": "2026-12-10T05:33:37.042749+01:00",
-  "effective_from": "2026-12-10",
-  "effective_to": "2026-12-10",
-  "reported_previous_price": 5.97,
+  "sent_at": "2026-12-11T07:47:41.376419+01:00",
+  "effective_from": "2026-12-11",
+  "effective_to": "2026-12-11",
+  "reported_previous_price": 5.96,
   "missing_tomorrow_for": "2026-12-05",
   "missing_tomorrow_for_at": "2026-12-04T23:06:22.275788+01:00"
 }
